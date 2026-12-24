@@ -54,6 +54,14 @@ A Maven plugin that produces typed Spring `RestClient` query / mutation / subscr
 
 ---
 
+## Upgrading to 2.0.1
+
+Update explicit return types and fixtures to match the selected fields and every list level. Set `<optionsThreshold>4</optionsThreshold>` for grouped calls.
+
+Set `<oneOfInputs>true</oneOfInputs>` to generate typed `@oneOf` arguments. Pass a generated variant to a positional call or an options object. Each variant sends one field.
+
+[Release notes](CHANGELOG.md)
+
 ## Quick Start
 
 Add the plugin to your `pom.xml` and bind it to the `generate-sources` phase:
@@ -64,7 +72,7 @@ Add the plugin to your `pom.xml` and bind it to the `generate-sources` phase:
     <plugin>
       <groupId>eu.metaengine</groupId>
       <artifactId>metaengine-graphql-java-spring-maven-plugin</artifactId>
-      <version>1.0.0</version>
+      <version>2.0.1</version>
       <executions>
         <execution>
           <goals><goal>generate</goal></goals>
@@ -89,7 +97,7 @@ mvn generate-sources
 The plugin can also be run directly without a lifecycle binding:
 
 ```bash
-mvn eu.metaengine:metaengine-graphql-java-spring-maven-plugin:generate \
+mvn eu.metaengine:metaengine-graphql-java-spring-maven-plugin:2.0.1:generate \
   -Dmetaengine.inputSpec=src/main/resources/schema.graphql \
   -Dmetaengine.packageName=com.example.api
 ```

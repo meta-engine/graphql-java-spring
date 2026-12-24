@@ -2,6 +2,18 @@
 
 See the [Maven Central version history](https://central.sonatype.com/artifact/eu.metaengine/metaengine-graphql-java-spring-maven-plugin/versions) for all published versions.
 
+## 2.0.1
+
+Selected responses preserve recursive references and nested lists. Java records retain selected discriminators. Typed options can group variables alongside existing positional calls.
+
+`MetaEngine.Java.GraphQL.Spring` 2.0.1 fixes `@oneOf` arguments in the [NuGet generator](https://www.nuget.org/packages/MetaEngine.Java.GraphQL.Spring/2.0.1). With @oneOf inputs enabled, Spring clients accept generated input types and lists in direct and grouped calls. Each input sends only its selected field.
+
+**Migration** Update explicit return types and fixtures to match the selected fields and every list level. Set `<optionsThreshold>4</optionsThreshold>` for grouped calls.
+
+## 1.1.0
+
+[Version 1.1.0 on Maven Central](https://central.sonatype.com/artifact/eu.metaengine/metaengine-graphql-java-spring-maven-plugin/1.1.0)
+
 ## 1.0.0
 
 Initial release — generate Java Spring GraphQL service clients and models from a GraphQL schema (SDL).
